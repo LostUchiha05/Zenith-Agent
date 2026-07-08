@@ -194,10 +194,6 @@ CSV Logger   Notification Engine
 
 Example:
 
-![Dashboard](assets/screenshot1.png)
+
 
 ---
-
-## License
-
-MIT License
