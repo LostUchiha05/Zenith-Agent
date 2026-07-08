@@ -1,0 +1,4 @@
+pygetwindow
+keyboard
+plyer
+pynput
